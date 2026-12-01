@@ -2,6 +2,9 @@
     :target: https://github.com/wireservice/csvkit/actions
     :alt: Build status
 
+Portfolio study: `Synthetic csvkit column projection <studies/csvkit-column-projection/README.md>`_.
+It demonstrates bounded selection of two columns from small synthetic CSV input.
+
 .. image:: https://codecov.io/github/wireservice/csvkit/graph/badge.svg
     :target: https://codecov.io/github/wireservice/csvkit
     :alt: Coverage status
